@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — VÉLA</title>
+  <style>
+    :root {
+      --bg: #F7F6F2;
+      --surface: #FFFFFF;
+      --border: #E4E1D8;
+      --text: #1A1E1B;
+      --muted: #5A625C;
+      --olive: #4E634B;
+      --olive-soft: #EEF2EB;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 740px;
+      margin: 0 auto;
+      padding: 40px 20px 72px;
+    }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 32px;
+      font-size: 13px;
+    }
+    .brand {
+      font-weight: 700;
+      letter-spacing: 2.6px;
+      text-transform: uppercase;
+      color: var(--olive);
+      text-decoration: none;
+    }
+    .nav-links {
+      display: flex;
+      gap: 18px;
+    }
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .nav-links a.active {
+      color: var(--text);
+      font-weight: 600;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 28px;
+    }
+    .eyebrow {
+      font-size: 11px;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+      color: var(--olive);
+      font-weight: 700;
+    }
+    h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 34px;
+      line-height: 1.15;
+      margin: 8px 0 8px;
+      font-weight: 600;
+    }
+    .updated {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 26px;
+    }
+    h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 21px;
+      margin: 28px 0 10px;
+      font-weight: 600;
+      color: var(--text);
+    }
+    p {
+      margin: 0 0 12px;
+      color: #2B312D;
+      font-size: 15px;
+    }
+    ul {
+      margin: 6px 0 14px;
+      padding-left: 20px;
+      color: #2B312D;
+      font-size: 15px;
+    }
+    li {
+      margin-bottom: 8px;
+    }
+    .callout {
+      background: var(--olive-soft);
+      border-left: 3px solid var(--olive);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin: 16px 0;
+      font-size: 14.5px;
+    }
+    a {
+      color: var(--olive);
+    }
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    @media (max-width: 520px) {
+      .card { padding: 24px 18px; }
+      h1 { font-size: 28px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="support.html">VÉLA</a>
+      <div class="nav-links">
+        <a class="active" href="privacy.html">Privacy Policy</a>
+        <a href="support.html">Help &amp; Support</a>
+      </div>
+    </nav>
+
+    <main class="card">
+      <div class="eyebrow">LEGAL &amp; DATA TRANSPARENCY</div>
+      <h1>Privacy Policy</h1>
+      <div class="updated">Effective Date: December 18, 2026</div>
+
+      <p>
+        VÉLA (“we,” “our,” or “the app”) respects your privacy. This policy explains what
+        information VÉLA collects, how it is used, which third-party services process it,
+        and how you can delete your data at any time.
+      </p>
+
+      <h2>1. Information We Collect</h2>
+      <ul>
+        <li>
+          <strong>Account Information (Optional):</strong> If you choose to create an account
+          for cloud sync, we store your email address and optional display name through
+          Supabase Authentication. You can also use VÉLA in local Guest Mode without creating
+          an account.
+        </li>
+        <li>
+          <strong>Trip &amp; Itinerary Data:</strong> Destinations, travel dates, budget tiers,
+          selected interests, custom stops, logged expenses, field notes, and packing checklists.
+          This data is cached locally on your device and synced to your private cloud account
+          only when you are signed in.
+        </li>
+        <li>
+          <strong>App Preferences:</strong> Your chosen appearance theme, preferred display
+          currency, and AI data-sharing consent preference, stored locally on your device.
+        </li>
+        <li>
+          <strong>Rate-Limiting Identifiers:</strong> To prevent abuse and keep AI features
+          reliable, our backend tracks daily AI request counts using your signed-in account ID
+          or, in Guest Mode, a one-way SHA-256 cryptographic hash of your network IP address
+          (your raw IP address is not stored).
+        </li>
+      </ul>
+
+      <h2>2. AI Processing &amp; Third-Party Services</h2>
+      <div class="callout">
+        <strong>Google Gemini AI Disclosure:</strong> Before sending any trip preferences or
+        refinement prompts to Google Gemini, VÉLA asks for your explicit in-app consent. Your
+        email address, password, and account credentials are never sent to Google Gemini. You
+        can reset this consent anytime in <em>Profile → Privacy &amp; Legal</em>.
+      </div>
+      <p>VÉLA relies on the following trusted infrastructure providers to deliver core features:</p>
+      <ul>
+        <li>
+          <strong>Google Gemini API:</strong> Processes your destination, travel dates, budget
+          tier, interests, and itinerary refinement prompts to generate and edit trip plans.
+        </li>
+        <li>
+          <strong>Supabase:</strong> Provides user authentication, encrypted database storage
+          for synced trips, and serverless edge functions.
+        </li>
+        <li>
+          <strong>Open-Meteo:</strong> Receives destination geographic coordinates to provide
+          daily weather forecasts and weather-based packing suggestions.
+        </li>
+        <li>
+          <strong>Exchange Rate Services:</strong> Provides currency conversion rates for
+          displaying estimated trip budgets in your preferred currency.
+        </li>
+        <li>
+          <strong>Apple Maps / Native Maps:</strong> Displays your daily route pins and opens
+          turn-by-turn directions when you choose to navigate to a stop.
+        </li>
+      </ul>
+
+      <h2>3. How We Use Your Data</h2>
+      <ul>
+        <li>Compose, refine, and display personalized travel itineraries and route maps.</li>
+        <li>Sync your trips across your devices when you sign in.</li>
+        <li>Generate offline-ready PDF trip dossiers and weather-aware packing lists.</li>
+        <li>Enforce fair daily usage limits and protect backend security.</li>
+      </ul>
+      <p>
+        <strong>We do not sell your personal data</strong>, and we do not use third-party
+        advertising SDKs or cross-app tracking.
+      </p>
+
+      <h2>4. Data Retention &amp; Account Deletion</h2>
+      <p>
+        Local trip data remains on your device until you delete individual trips, sign out of
+        a synced account, or uninstall the app. Cloud-synced data is retained only while your
+        account is active.
+      </p>
+      <p>
+        You can permanently delete your account and all cloud-synced trips at any time directly
+        inside the app: open <strong>Profile → Account &amp; Cloud Sync → Delete Account</strong>.
+        Deletion is immediate and irreversible, removing your trips, profile record, and
+        authentication account from our servers as well as clearing local device cache.
+      </p>
+      <p>
+        You may also request data deletion by emailing
+        <a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a>.
+      </p>
+
+      <h2>5. Children’s Privacy</h2>
+      <p>
+        VÉLA is not directed to children under 13, and we do not knowingly collect personal
+        information from children under 13.
+      </p>
+
+      <h2>6. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy as VÉLA evolves. Any changes will be posted on this
+        page with an updated effective date.
+      </p>
+
+      <h2>7. Contact Us</h2>
+      <p>
+        If you have questions about this Privacy Policy or your data, contact us at
+        <a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a>.
+      </p>
+    </main>
+
+    <footer>
+      &copy; 2026 VÉLA. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
