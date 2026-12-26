@@ -3,575 +3,207 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#0B0E14" />
   <title>Privacy Policy — VÉLA</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Red+Hat+Mono:wght@400;500;600&display=swap"
-    rel="stylesheet"
-  />
   <style>
     :root {
-      --canvas: #0B0E14;
-      --surface: #141922;
-      --surface-elevated: #1B222E;
-      --border: rgba(231, 236, 244, 0.09);
-      --border-strong: rgba(231, 236, 244, 0.16);
-      --text-primary: #EDF1F7;
-      --text-secondary: #94A0B2;
-      --text-muted: #687487;
-      --primary: #AEC9EB;
-      --primary-vibrant: #4E82F0;
-      --primary-soft: rgba(78, 130, 240, 0.16);
-      --coral: #FFB4A4;
-      --emerald: #34D399;
-      --emerald-soft: rgba(52, 211, 153, 0.14);
-      --glass: rgba(20, 25, 34, 0.78);
+      --bg: #F7F6F2;
+      --surface: #FFFFFF;
+      --border: #E4E1D8;
+      --text: #1A1E1B;
+      --muted: #5A625C;
+      --olive: #4E634B;
+      --olive-soft: #EEF2EB;
     }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
+    * { box-sizing: border-box; }
     body {
       margin: 0;
       padding: 0;
-      background-color: var(--canvas);
-      background-image: radial-gradient(
-        ellipse 80% 420px at 50% -80px,
-        rgba(78, 130, 240, 0.22),
-        transparent 70%
-      );
-      color: var(--text-primary);
-      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
-      line-height: 1.68;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      line-height: 1.65;
       -webkit-font-smoothing: antialiased;
     }
-
     .wrap {
-      max-width: 780px;
+      max-width: 740px;
       margin: 0 auto;
-      padding: 28px 20px 80px;
+      padding: 40px 20px 72px;
     }
-
-    /* Floating Frosted Capsule Nav */
-    .nav-shell {
-      position: sticky;
-      top: 16px;
-      z-index: 20;
+    nav {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 12px;
-      background: var(--glass);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
-      border: 1px solid var(--border-strong);
-      border-radius: 999px;
-      padding: 8px 8px 8px 20px;
       margin-bottom: 32px;
-      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.36);
-    }
-
-    .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-weight: 700;
       font-size: 13px;
-      letter-spacing: 3px;
+    }
+    .brand {
+      font-weight: 700;
+      letter-spacing: 2.6px;
       text-transform: uppercase;
-      color: var(--text-primary);
+      color: var(--olive);
       text-decoration: none;
     }
-
-    .brand-dot {
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background: var(--primary-vibrant);
-      box-shadow: 0 0 10px var(--primary-vibrant);
-    }
-
     .nav-links {
       display: flex;
-      align-items: center;
-      gap: 4px;
+      gap: 18px;
     }
-
     .nav-links a {
-      color: var(--text-secondary);
+      color: var(--muted);
       text-decoration: none;
-      font-size: 13px;
-      font-weight: 600;
-      padding: 9px 16px;
-      border-radius: 999px;
-      transition: color 0.18s ease, background-color 0.18s ease;
+      font-weight: 500;
     }
-
-    .nav-links a:hover {
-      color: var(--text-primary);
-    }
-
     .nav-links a.active {
-      background: var(--primary-vibrant);
-      color: #FFFFFF;
-      box-shadow: 0 4px 14px rgba(78, 130, 240, 0.38);
+      color: var(--text);
+      font-weight: 600;
     }
-
-    /* Hero Header Card */
-    .hero-card {
+    .card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 24px;
-      padding: 32px 30px;
-      margin-bottom: 18px;
+      border-radius: 20px;
+      padding: 32px 28px;
     }
-
     .eyebrow {
-      font-family: 'Red Hat Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
       font-size: 11px;
-      letter-spacing: 1.4px;
+      letter-spacing: 1.6px;
       text-transform: uppercase;
-      color: var(--coral);
-      font-weight: 500;
+      color: var(--olive);
+      font-weight: 700;
     }
-
     h1 {
-      font-family: 'Playfair Display', Georgia, "Times New Roman", serif;
-      font-size: 40px;
-      line-height: 1.12;
-      font-weight: 500;
-      margin: 10px 0 14px;
-      letter-spacing: -0.02em;
-      color: var(--text-primary);
-    }
-
-    h1 em {
-      font-style: italic;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 34px;
+      line-height: 1.15;
+      margin: 8px 0 8px;
       font-weight: 600;
-      color: var(--primary);
     }
-
-    .lead {
-      margin: 0;
-      font-size: 15.5px;
-      color: var(--text-secondary);
-      max-width: 62ch;
+    .updated {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 26px;
     }
-
-    .meta-strip {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 22px;
-      padding-top: 20px;
-      border-top: 1px solid var(--border);
-    }
-
-    .meta-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      font-family: 'Red Hat Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 11px;
-      letter-spacing: 0.4px;
-      color: var(--text-primary);
-      background: var(--surface-elevated);
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 6px 12px;
-    }
-
-    .status-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--emerald);
-      box-shadow: 0 0 8px var(--emerald);
-    }
-
-    /* Policy Body Card */
-    .doc-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 24px;
-      padding: 12px 30px 32px;
-    }
-
-    section {
-      padding: 24px 0;
-      border-bottom: 1px solid var(--border);
-    }
-
-    section:last-child {
-      border-bottom: none;
-      padding-bottom: 4px;
-    }
-
-    .section-head {
-      display: flex;
-      align-items: baseline;
-      gap: 12px;
-      margin-bottom: 12px;
-    }
-
-    .section-num {
-      font-family: 'Red Hat Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 11.5px;
-      font-weight: 600;
-      color: var(--primary);
-      background: var(--surface-elevated);
-      border: 1px solid var(--border-strong);
-      border-radius: 8px;
-      padding: 2px 8px;
-      flex-shrink: 0;
-    }
-
     h2 {
-      font-family: 'Playfair Display', Georgia, "Times New Roman", serif;
-      font-size: 22px;
-      line-height: 1.25;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 21px;
+      margin: 28px 0 10px;
       font-weight: 600;
-      margin: 0;
-      color: var(--text-primary);
+      color: var(--text);
     }
-
     p {
       margin: 0 0 12px;
-      color: var(--text-secondary);
+      color: #2B312D;
       font-size: 15px;
     }
-
-    p:last-child {
-      margin-bottom: 0;
-    }
-
-    strong {
-      color: var(--text-primary);
-      font-weight: 600;
-    }
-
     ul {
-      margin: 8px 0 12px;
+      margin: 6px 0 14px;
       padding-left: 20px;
-      color: var(--text-secondary);
+      color: #2B312D;
       font-size: 15px;
     }
-
     li {
-      margin-bottom: 10px;
+      margin-bottom: 8px;
     }
-
-    li:last-child {
-      margin-bottom: 0;
-    }
-
-    /* Monospace Insider Callout */
     .callout {
-      display: flex;
-      align-items: stretch;
-      gap: 14px;
-      background: var(--surface-elevated);
-      border: 1px solid var(--border-strong);
-      border-radius: 16px;
-      padding: 16px 18px;
-      margin: 14px 0 18px;
-    }
-
-    .callout-bar {
-      width: 3px;
-      border-radius: 2px;
-      background: var(--primary-vibrant);
-      flex-shrink: 0;
-    }
-
-    .callout-body {
-      font-family: 'Red Hat Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 12.5px;
-      line-height: 1.65;
-      color: var(--text-secondary);
-    }
-
-    .callout-body strong {
-      color: var(--primary);
-    }
-
-    /* Provider Key-Value Rows */
-    .kv-list {
-      margin-top: 12px;
-      border-top: 1px solid var(--border);
-    }
-
-    .kv-row {
-      display: grid;
-      grid-template-columns: 185px 1fr;
-      gap: 14px;
-      padding: 13px 0;
-      border-bottom: 1px solid var(--border);
+      background: var(--olive-soft);
+      border-left: 3px solid var(--olive);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin: 16px 0;
       font-size: 14.5px;
     }
-
-    .kv-row:last-child {
-      border-bottom: none;
+    a {
+      color: var(--olive);
     }
-
-    .kv-label {
-      font-weight: 600;
-      color: var(--text-primary);
-    }
-
-    .kv-val {
-      color: var(--text-secondary);
-    }
-
-    .path-badge {
-      display: inline-block;
-      font-family: 'Red Hat Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 12.5px;
-      color: var(--primary);
-      background: var(--surface-elevated);
-      border: 1px solid var(--border-strong);
-      border-radius: 8px;
-      padding: 2px 8px;
-    }
-
-    a.inline {
-      color: var(--primary);
-      text-decoration: none;
-      border-bottom: 1px solid rgba(174, 201, 235, 0.35);
-      transition: border-color 0.18s ease, color 0.18s ease;
-    }
-
-    a.inline:hover {
-      color: #FFFFFF;
-      border-bottom-color: var(--primary-vibrant);
-    }
-
     footer {
-      margin-top: 32px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 10px;
-      font-family: 'Red Hat Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 11.5px;
-      color: var(--text-muted);
-      padding: 0 6px;
+      margin-top: 28px;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--muted);
     }
-
-    @media (max-width: 600px) {
-      .wrap { padding: 18px 14px 60px; }
-      .hero-card, .doc-card { padding-left: 20px; padding-right: 20px; }
-      h1 { font-size: 32px; }
-      .kv-row { grid-template-columns: 1fr; gap: 4px; }
-      .nav-links a { padding: 8px 12px; font-size: 12.5px; }
+    @media (max-width: 520px) {
+      .card { padding: 24px 18px; }
+      h1 { font-size: 28px; }
     }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <nav class="nav-shell" aria-label="Primary navigation">
-      <a class="brand" href="support.html">
-        VÉLA <span class="brand-dot" aria-hidden="true"></span>
-      </a>
+    <nav>
+      <a class="brand" href="support.html">VÉLA</a>
       <div class="nav-links">
-        <a class="active" href="privacy.html">Privacy</a>
-        <a href="support.html">Support</a>
+        <a class="active" href="privacy.html">Privacy Policy</a>
+        <a href="support.html">Help &amp; Support</a>
       </div>
     </nav>
 
-    <header class="hero-card">
-      <div class="eyebrow">LEGAL &amp; DATA TRANSPARENCY</div>
-      <h1>Privacy <em>Policy</em></h1>
-      <p class="lead">
-        VÉLA respects your privacy. Here is a clear breakdown of what data the app uses,
-        which services power live itineraries, and how you can delete your account and
-        saved trips at any time.
-      </p>
+    <main class="card">
+      <h1>Privacy Policy</h1>
+      <div class="updated">Last updated 26 December 2026</div>
+      <p>This policy covers the VÉLA travel app. It explains what we collect, why, who receives it, how long it is kept and how to delete it.</p>
+      <h2>The short version</h2>
+      <ul>
+      <li>You can use VÉLA without an account. Your trips then stay on your phone.</li>
+      <li>We do not sell your data, show adverts or track you across other apps and websites.</li>
+      <li>AI planning sends trip details to Google Gemini, and only after you allow it.</li>
+      <li>You can delete your account and your synced trips inside the app.</li>
+      </ul>
 
-      <div class="meta-strip">
-        <span class="meta-pill">
-          <span class="status-dot" aria-hidden="true"></span>
-          EFFECTIVE · DEC 18, 2026
-        </span>
-        <span class="meta-pill">NO AD TRACKING</span>
-        <span class="meta-pill">NO DATA SALES</span>
-        <span class="meta-pill">INSTANT IN-APP DELETION</span>
-      </div>
-    </header>
+      <h2>What we collect and why</h2>
+      <ul>
+      <li><b>Account details, if you make an account.</b> Your name, your email address and your password if you set one. If you use Google to sign in, Google shares your name, email address and profile photo. Our sign-in provider, Clerk, also records sign-in details such as your device and IP address to keep accounts safe.</li>
+      <li><b>Your trips.</b> Places, the city you leave from, dates, budget, who is going and how many, interests, stops, spending, notes and packing lists. They are saved on your phone so that you can plan. While you are signed in, they are also copied to your private account so that you can use them on another device.</li>
+      <li><b>Your preferences.</b> Your answers when you first open the app, saved places, theme, currency and AI permission. These stay on your phone.</li>
+      <li><b>AI use counts.</b> How many AI trips and edits your account makes each day, so that we can apply the daily limit.</li>
+      </ul>
+      <p>VÉLA does not ask for your phone’s location, contacts or photo library, and it has no analytics or advertising code.</p>
 
-    <main class="doc-card">
-      <section>
-        <div class="section-head">
-          <span class="section-num">01</span>
-          <h2>Information We Collect</h2>
-        </div>
-        <ul>
-          <li>
-            <strong>Account Details (Optional):</strong> If you sign up for cloud sync, we
-            store your email address and optional display name via Supabase Authentication.
-            You can also use VÉLA in local Guest Mode without creating an account.
-          </li>
-          <li>
-            <strong>Trips &amp; Itineraries:</strong> Destinations, travel dates, budget
-            tiers, interests, custom stops, logged expenses, field notes, and packing
-            checklists. These stay cached locally on your device and sync to your private
-            cloud account only while you are signed in.
-          </li>
-          <li>
-            <strong>App Preferences:</strong> Theme appearance, preferred display currency,
-            and AI consent status are stored locally on your device.
-          </li>
-          <li>
-            <strong>Fair-Use Rate Limits:</strong> To prevent abuse and keep AI features
-            responsive, our backend tracks daily AI request counts using your account ID—or,
-            in Guest Mode, a one-way SHA-256 cryptographic hash of your network IP address.
-            Raw IP addresses are never stored.
-          </li>
-        </ul>
-      </section>
+      <h2>AI planning with Google Gemini</h2>
+      <p>AI planning is optional, needs an account and is only for people aged 18 or over. VÉLA asks for your permission before it sends anything.</p>
+      <ul>
+      <li><b>For a new trip, we send:</b> places, the city you leave from, dates, budget, who is going and how many, interests, pace and type of stay.</li>
+      <li><b>For a change, we send:</b> what you ask for, and the stops in your plan with their times, costs and notes.</li>
+      <li><b>We do not send:</b> your name, email address, password, spending, packing list or the trip’s My notes.</li>
+      </ul>
+      <p>Google may use what is sent, and the replies, to improve its products. People may read it as part of that work. Please do not put private information in your AI requests or in the notes on your stops. <a href="https://ai.google.dev/gemini-api/terms">Google’s Gemini terms</a> explain more.</p>
+      <p>To withdraw your permission, open <b>Profile</b>, go to <b>Privacy &amp; legal</b> and tap the AI permission. This stops anything new being sent. It does not recall what was sent before.</p>
 
-      <section>
-        <div class="section-head">
-          <span class="section-num">02</span>
-          <h2>AI Processing &amp; Infrastructure Partners</h2>
-        </div>
+      <h2>Services that receive data</h2>
+      <p>We share only what each service needs to do its job. Any service your phone contacts directly also sees your IP address.</p>
+      <ul>
+      <li><b>Clerk</b> handles sign-in, account security and the codes we email you.</li>
+      <li><b>Google</b> confirms who you are, if you choose to sign in with Google.</li>
+      <li><b>Supabase</b> stores synced trips and AI use counts, and runs our server code.</li>
+      <li><b>Google Gemini</b> writes and edits trip plans, as described above.</li>
+      <li><b>Open-Meteo</b> receives the names or map positions of places, and your trip dates, to find a place and its weather.</li>
+      <li><b>Frankfurter and ExchangeRate-API</b> receive currency codes and return exchange rates.</li>
+      <li><b>Unsplash</b> supplies travel photos.</li>
+      <li><b>Google Fonts</b> supplies lettering when you make a PDF.</li>
+      <li><b>Apple Maps</b> shows your route. If you open directions, it receives the stop. On devices not made by Apple, Google Maps does this.</li>
+      <li><b>Google Hotels</b> opens in your browser with the name of the place, if you tap a hotel search.</li>
+      </ul>
+      <p>We expect these services to protect personal data to the same standard as this policy, and we do not allow them to use it for advertising on our behalf. They may process it in countries other than yours.</p>
 
-        <div class="callout">
-          <div class="callout-bar" aria-hidden="true"></div>
-          <div class="callout-body">
-            <strong>GOOGLE GEMINI DISCLOSURE:</strong> VÉLA asks for your explicit in-app
-            consent before sending trip preferences or refinement prompts to Google Gemini.
-            Your email address, password, and account credentials are never sent to the AI
-            model. Reset this consent anytime in Profile → Privacy &amp; legal.
-          </div>
-        </div>
+      <h2>How long we keep it</h2>
+      <ul>
+      <li><b>On your phone:</b> trips and preferences stay until you delete them, delete your account or remove the app. Signing out clears that account’s trips from the phone. If some changes have not been uploaded yet, they stay until you sign in again.</li>
+      <li><b>In your account:</b> synced trips stay while your account is open. If you delete one trip, its contents are removed and a small marker stays, so that your other devices delete it too.</li>
+      <li><b>AI use counts</b> stay while your account is open.</li>
+      <li><b>Backups and security logs</b> kept by our providers may last for a limited time after that.</li>
+      </ul>
 
-        <p>VÉLA uses the following infrastructure providers to power core features:</p>
+      <h2>Deleting your data</h2>
+      <p>Open <b>Profile</b> and tap <b>Delete account</b>. This removes your sign-in, synced trips and AI use counts from our servers, and clears that account from the phone you are using. On any other phone, remove the app to clear what is saved there. It cannot be undone.</p>
+      <p>We keep only your old account’s ID, which is a random code, and the date you asked. This stops another device from sending the deleted trips back.</p>
+      <p>If you use VÉLA without an account, delete your trips or remove the app. You can also email us to ask for a copy of your data, a correction or deletion.</p>
 
-        <div class="kv-list">
-          <div class="kv-row">
-            <div class="kv-label">Google Gemini API</div>
-            <div class="kv-val">
-              Processes destination, travel dates, budget tier, interests, and refinement
-              prompts to compose and update itineraries.
-            </div>
-          </div>
-          <div class="kv-row">
-            <div class="kv-label">Supabase</div>
-            <div class="kv-val">
-              Handles authentication, encrypted database storage for synced trips, and
-              serverless edge functions.
-            </div>
-          </div>
-          <div class="kv-row">
-            <div class="kv-label">Open-Meteo</div>
-            <div class="kv-val">
-              Receives destination geographic coordinates to supply live weather forecasts
-              and weather-smart packing lists.
-            </div>
-          </div>
-          <div class="kv-row">
-            <div class="kv-label">Exchange Rate Feeds</div>
-            <div class="kv-val">
-              Provides live currency conversion rates so budgets display in your preferred
-              currency.
-            </div>
-          </div>
-          <div class="kv-row">
-            <div class="kv-label">Apple / Google Maps</div>
-            <div class="kv-val">
-              Renders daily route pins and launches native turn-by-turn directions when you
-              choose to navigate to a stop.
-            </div>
-          </div>
-        </div>
-      </section>
+      <h2>Children</h2>
+      <p>VÉLA is not meant for children under 13, and we do not knowingly collect their information. AI planning is only for people aged 18 or over.</p>
 
-      <section>
-        <div class="section-head">
-          <span class="section-num">03</span>
-          <h2>How We Use Your Data</h2>
-        </div>
-        <ul>
-          <li>Build, refine, and display day-by-day itineraries and interactive route maps.</li>
-          <li>Back up and sync your saved trips across devices when signed in.</li>
-          <li>Generate offline-ready PDF trip dossiers and weather-aware packing checklists.</li>
-          <li>Maintain fair daily usage quotas and backend security.</li>
-        </ul>
-        <p>
-          <strong>We never sell your personal data.</strong> VÉLA contains zero third-party
-          ad SDKs and performs no cross-app tracking.
-        </p>
-      </section>
-
-      <section>
-        <div class="section-head">
-          <span class="section-num">04</span>
-          <h2>Retention &amp; Account Deletion</h2>
-        </div>
-        <p>
-          Local trips stay on your device until you delete them, sign out of a synced
-          account, or uninstall the app. Cloud-synced data is kept only while your account
-          remains active.
-        </p>
-        <p>
-          To permanently delete your account and all cloud-synced itineraries directly in
-          the app, go to
-          <span class="path-badge">Profile → Account &amp; sync → Delete account</span>.
-          Deletion is immediate and irreversible, erasing your trips, profile record,
-          authentication account, and local device cache.
-        </p>
-        <p>
-          You may also request manual deletion by emailing
-          <a class="inline" href="mailto:velatravelsupport@gmail.com">velatravelsupport@gmail.com</a>.
-        </p>
-      </section>
-
-      <section>
-        <div class="section-head">
-          <span class="section-num">05</span>
-          <h2>Children’s Privacy</h2>
-        </div>
-        <p>
-          VÉLA is not intended for children under 13, and we do not knowingly collect
-          personal information from children under 13.
-        </p>
-      </section>
-
-      <section>
-        <div class="section-head">
-          <span class="section-num">06</span>
-          <h2>Policy Updates</h2>
-        </div>
-        <p>
-          We may update this Privacy Policy as VÉLA introduces new features. Any revisions
-          will be posted on this page with an updated effective date.
-        </p>
-      </section>
-
-      <section>
-        <div class="section-head">
-          <span class="section-num">07</span>
-          <h2>Contact</h2>
-        </div>
-        <p>
-          Questions about this policy or your data? Reach out anytime at
-          <a class="inline" href="mailto:velatravelsupport@gmail.com">velatravelsupport@gmail.com</a>.
-        </p>
-      </section>
+      <h2>Changes and questions</h2>
+      <p>If this policy changes, we will post the new version here with a new date. If we change what is sent to AI or how it is used, the app will ask for your permission again. For questions, write to <a class="inline" href="mailto:velatravelsupport@gmail.com">velatravelsupport@gmail.com</a>.</p>
     </main>
 
     <footer>
-      <span>© 2026 VÉLA · ALL RIGHTS RESERVED</span>
-      <a class="inline" href="support.html">Help &amp; Support →</a>
+      &copy; 2026 VÉLA. All rights reserved.
     </footer>
   </div>
 </body>
